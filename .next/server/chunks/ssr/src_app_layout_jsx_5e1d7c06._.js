@@ -1,0 +1,3 @@
+module.exports=[49575,a=>{"use strict";var b=a.i(7997);function c({children:a}){return(0,b.jsx)("html",{lang:"en",children:(0,b.jsx)("body",{className:"bg-slate-50 text-slate-800 font-sans antialiased selection:bg-red-200 selection:text-red-900",children:a})})}a.s(["default",()=>c,"metadata",0,{title:"Twilio Intelligent Outbound 2026 | Solutions Arch",description:"Converted Next.js app"}])}];
+
+//# sourceMappingURL=src_app_layout_jsx_5e1d7c06._.js.map

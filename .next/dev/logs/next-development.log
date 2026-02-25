@@ -1,0 +1,33 @@
+[00:00:00.800] Server  LOG     ✓ Ready in 520ms
+[00:00:02.584] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[00:01:02.601] Server  LOG     ✓ Compiled in 655ms
+[00:01:05.253] Server  LOG     ✓ Compiled in 37ms
+[00:01:13.212] Server  LOG     ✓ Compiled in 30ms
+[00:01:22.823] Server  LOG     ✓ Compiled in 36ms
+[00:01:35.262] Server  LOG     ✓ Compiled in 22ms
+[00:01:40.617] Server  LOG     ✓ Compiled in 26ms
+[00:01:41.177] Browser ERROR   ./src/components/PainPoints.jsx:42:13
+Parsing ecmascript source code failed
+  40 |           </table>
+  41 |         </div>
+> 42 |       </div>
+     |             ^
+> 43 |     </section>
+     | ^^^^^
+  44 |   )
+  45 | }
+  46 |
+
+Expected '</', got 'jsx text'
+
+Import traces:
+  Client Component Browser:
+    ./src/components/PainPoints.jsx [Client Component Browser]
+    ./src/app/page.jsx [Client Component Browser]
+    ./src/app/page.jsx [Server Component]
+
+  Client Component SSR:
+    ./src/components/PainPoints.jsx [Client Component SSR]
+    ./src/app/page.jsx [Client Component SSR]
+    ./src/app/page.jsx [Server Component]
+[00:01:57.596] Server  LOG     ✓ Compiled in 26ms
